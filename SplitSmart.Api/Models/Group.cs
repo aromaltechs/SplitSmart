@@ -7,6 +7,6 @@
         public int CreatedByUserId { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 
-        public List<GroupMember> Members { get; set; } = new(); // Navigation property to the GroupMember entity
+        public List<GroupMember> Members { get; set; } = new(); // Navigation property to the GroupMember entity or shortcut
     }
 }

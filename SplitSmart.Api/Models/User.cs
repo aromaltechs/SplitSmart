@@ -7,6 +7,6 @@
         public string Email { get; set; } = string.Empty;
         public string PasswordHash { get; set; } = string.Empty;
 
-        public List<GroupMember> GroupMemberships { get; set; } = new();  // Navigation property to the GroupMember entity
+        public List<GroupMember> GroupMemberships { get; set; } = new();  // Navigation property to the GroupMember entity or shortcut
     }
 }

@@ -3,11 +3,11 @@
 namespace SplitSmart.Api.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/[controller]")]  //address
     public class HealthController : ControllerBase
     {
-        [HttpGet]
-        public IActionResult Get()
+        [HttpGet]   //"bring me orders"
+        public IActionResult Get()  //reply
         {
             return Ok(new { status = "SplitSmart API is running" });
         }
